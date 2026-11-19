@@ -1,0 +1,5 @@
+DATA_MODE=demo
+# RITMO_AUTH é preenchido por npm run senha
+# DATA_MODE=live
+# GARMIN_PERSONAL_API_KEY=
+# GARMIN_HISTORY_FROM=2018-01-01

@@ -1,0 +1,45 @@
+{
+  "name": "ritmo-dashboard-pessoal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite build --mode local-preview && vite preview --host 127.0.0.1 --mode local-preview",
+    "typecheck": "wrangler types && tsc --noEmit",
+    "test": "npm run build && node --experimental-strip-types --test tests/dashboard.test.mjs",
+    "db:local": "wrangler d1 migrations apply ritmo --local",
+    "db:remote": "wrangler d1 migrations apply ritmo --remote",
+    "senha": "node --experimental-strip-types scripts/password.mjs",
+    "senha:cloudflare": "node --experimental-strip-types scripts/password.mjs --cloudflare",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.0",
+    "hono": "^4.11.0",
+    "jose": "^6.1.0",
+    "lucide-react": "^0.554.0",
+    "papaparse": "^5.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.0",
+    "recharts": "^3.4.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.15.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/papaparse": "^5.3.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "miniflare": "^4.20260730.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "wrangler": "^4.54.0"
+  }
+}
