@@ -1,4 +1,4 @@
-# Ritmo
+# ![Ritmo](./.github/capa.jpg)
 
 O Ritmo reúne o histórico do Garmin Connect, as medições de composição corporal e a previsão do tempo em um painel de acesso individual. A proposta é acompanhar a preparação para uma meia maratona e escolher um bom horário para o próximo treino.
 
