@@ -1,6 +1,16 @@
 # Ritmo
 
-Dashboard privado para consultar atividades do Garmin Connect, organizar ciclos de meia maratona, registrar bioimpedância e escolher horários de treino com a previsão do Open-Meteo. A interface usa React, Vite e Recharts. O Worker usa Hono e D1.
+O Ritmo reúne o histórico do Garmin Connect, as medições de composição corporal e a previsão do tempo em um painel de acesso individual. A proposta é acompanhar a preparação para uma meia maratona e escolher um bom horário para o próximo treino.
+
+**React · Vite · Recharts · Hono · Cloudflare D1**
+
+## Como os dados chegam ao painel
+
+- [Treinos](worker/garmin.ts) — Integração com o Garmin Connect.
+- [Clima](worker/weather.ts) — Consulta à previsão do Open-Meteo.
+- [Armazenamento](worker/database.ts) e [acesso](worker/auth.ts) — Organização dos registros e controle de acesso à instalação.
+
+Para explorar o projeto, use dados de teste. Mantenha credenciais e exportações pessoais fora do repositório.
 
 ## Desenvolvimento local
 
@@ -62,3 +72,7 @@ Mantenha os backups fora do repositório. Consulte [Exportação e importação 
 ## Escopo desta versão
 
 A primeira versão inclui resumos Garmin e zonas, atividades e detalhes de demonstração, calendário semanal, vinculação de sessões, medições manuais e previsão com janelas sugeridas. A Garmin real precisa ser validada com o secret do proprietário. Importação de FIT, séries GPS, comparação entre ciclos, clima histórico, Finanças e Trabalho pertencem às próximas etapas descritas no [prompt do produto](PROMPT-DASHBOARD-PESSOAL.md).
+
+---
+
+[Mais projetos de Alexandre Iglesias Rodrigues](https://github.com/airodrigues)
